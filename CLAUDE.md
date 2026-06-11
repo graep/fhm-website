@@ -1,0 +1,1 @@
+This folder contains the running checklist of all the important milestones that need to be achieved in rebuilding a HVAC website within WordPress
