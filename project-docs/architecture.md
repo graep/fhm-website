@@ -26,7 +26,7 @@ Migration of an HVAC company website from Duda to WordPress. The live Duda site 
 | Environment | URL |
 |---|---|
 | Live (Duda) | https://www.fhmheatingandair.com |
-| Staging (WordPress) | http://gxg.gum.mybluehost.me/~fhmheati/ |
+| Staging (WordPress) | http://gxq.gum.mybluehost.me/~fhmheati/ |
 
 ---
 

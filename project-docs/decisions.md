@@ -48,9 +48,10 @@
 
 ## Page Inventory
 
-### Decision: The Plumbing page exists but its nav placement is the client's call
-**What's known:** `/plumbing` is live, indexed at sitemap priority 1.0, has its own meta title and description, and has full page content. It is NOT linked from the navigation. It has always been a navigation orphan on the Duda site.  
-**Decision pending:** Does the client want to add it to the Services dropdown in the rebuild, or keep it nav-hidden? Either is fine — but it must be decided before the nav is built, and the page must be rebuilt regardless (it's indexed).
+### Decision: Add Plumbing to the Services dropdown in the rebuild
+**What's known:** `/plumbing` is live, indexed at sitemap priority 1.0, has its own meta title and description, and has full page content. On the original Duda site it is NOT linked from the navigation — it has always been a navigation orphan there.  
+**Chosen (2026-06-18):** Add Plumbing to the Services dropdown in the WordPress rebuild, alongside Heating and Air, Gas Piping, Service and Repair, and Trane Products.  
+**Why:** Client decision. This also retroactively confirms the nav structure already built in WordPress staging — Plumbing was added to the Services dropdown there during Phase 4 before this decision was formally recorded (see `current-status.md`); that build choice was correct and needs no rework.
 
 ---
 
