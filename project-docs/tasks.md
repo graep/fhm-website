@@ -17,6 +17,15 @@
 - [x] Install Yoast SEO plugin
 - [x] Confirm staging indexing protection (Bluehost Coming Soon mode)
 - [x] Confirm client ownership and access permissions
+- [x] Set global colors + fonts in Elementor Site Settings
+- [x] Upload logo + favicon
+- [x] Initialize Git repository
+- [x] Security hardening (DISALLOW_FILE_EDIT + UpdraftPlus daily backups to Google Drive)
+- [x] Build Header template (announcement bar + logo + nav menu)
+- [x] Build Footer template (logo + NAP + Google review button)
+- [x] Create WordPress navigation menu (Main Navigation)
+- [x] Create all 23 pages as drafts with correct slugs
+- [x] Set Homepage as static front page
 
 ---
 
@@ -56,7 +65,7 @@
    - Configure automatic backups in Bluehost or via plugin
 
 6. **Build Header template** (Elementor Theme Builder → Header)
-   - Announcement bar: "Contact Us Today · (828) 859-9867"
+   - Top contact strip: phone icon (no text label) + tap-to-call "(828) 859-9867", right-aligned — verified against `captures/wget/www.fhmheatingandair.com/index.html`. No "Contact Us Today" or other text in this strip.
    - Logo (linked to homepage)
    - Nav Menu widget with Services dropdown
 
@@ -148,8 +157,8 @@
 | Environment ready | ✅ Complete |
 | All reference captures done | ✅ Complete |
 | SEO baseline recorded | ⏳ Blocked — needs client access |
-| Global layout (header/footer/nav) built | 🔲 Not started |
-| All pages rebuilt | 🔲 Not started |
+| Global layout (header/footer/nav) built | ✅ Complete |
+| All pages rebuilt | 🔧 In progress — homepage hero being built |
 | QA passed | 🔲 Not started |
 | DNS swapped | 🔲 Not started |
 | Post-launch monitoring complete | 🔲 Not started |

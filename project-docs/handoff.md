@@ -79,7 +79,7 @@ In priority order — pick up here:
 3. **Upload logo** in Elementor Site Settings (use `fulllogo_transparent_nobuffer` from `assets/images/`)
 4. **Initialize Git** — track theme/custom code only, first commit: `"Initial WordPress setup"`
 5. **Configure security** — add `define('DISALLOW_FILE_EDIT', true);` to wp-config.php, set up backups
-6. **Build Header template** in Elementor Theme Builder (announcement bar → logo → Nav Menu widget)
+6. **Build Header template** in Elementor Theme Builder (top contact strip: phone icon + tap-to-call number only, no text label → logo → Nav Menu widget) — verify structure against `captures/wget/www.fhmheatingandair.com/index.html`, not against this summary
 7. **Build Footer template** in Elementor Theme Builder (logo → NAP → copyright → review badge)
 8. **Create WordPress navigation menu** (Home, Services dropdown, etc.)
 
